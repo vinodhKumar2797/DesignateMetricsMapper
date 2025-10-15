@@ -1,0 +1,25 @@
+@RELATION class_metrics_churn_refactor_sample
+
+@ATTRIBUTE commit_id              {}
+@ATTRIBUTE file_path              {}
+@ATTRIBUTE package_name           {}
+@ATTRIBUTE type_name              {}
+@ATTRIBUTE LOC                    NUMERIC
+@ATTRIBUTE WMC                    NUMERIC
+@ATTRIBUTE LCOM                   REAL
+@ATTRIBUTE NOM                    NUMERIC
+@ATTRIBUTE DIT                    NUMERIC
+@ATTRIBUTE fanIn                  NUMERIC
+@ATTRIBUTE fanOut                 NUMERIC
+@ATTRIBUTE design_smell_count     NUMERIC
+@ATTRIBUTE testability_smell_count NUMERIC
+@ATTRIBUTE status                 {ADD,MODIFY,DELETE,RENAME,COPY,UNKNOWN}
+@ATTRIBUTE added                  NUMERIC
+@ATTRIBUTE deleted                NUMERIC
+@ATTRIBUTE net                    NUMERIC
+@ATTRIBUTE refactorings_here      {true,false}
+@ATTRIBUTE refactoring_types      {}
+
+@DATA
+"e0340c896977e4dea905370bd8d7db05f1ad2b3f","src/main/java/org/apache/commons/lang3/EnumUtils.java","org.apache.commons.lang3","EnumUtils",420,12,0.32,18,2,3,5,1,0,MODIFY,14,3,11,true,?
+
